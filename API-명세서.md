@@ -6,3 +6,7 @@
 * 로그인 페이지: GET /login
 * 로그인 요청: POST /login
 
+**메인화면 : /map
+* 가게 기본 정보 조회 : GET /map/store
+* 가게 상세 정보 조회 : GET /map/store/{store_id}
+
