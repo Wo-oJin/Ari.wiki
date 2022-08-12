@@ -15,7 +15,7 @@
 
 
 
-**메인 화면 : /map**
+## 메인 화면 : /map**
 * 가게 기본 정보 조회 : GET /map/store
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 
