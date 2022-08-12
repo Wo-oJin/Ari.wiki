@@ -1,6 +1,6 @@
 # 필요한 API 목록 정리
 
-***인증 관련 : /auth**</br>
+## 인증 관련 : /auth**</br>
 ** 회원가입
 * User 회원 가입: POST /signup-user
 * Owner 회원 가입: POST /signup-owner
