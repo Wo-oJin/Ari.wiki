@@ -12,6 +12,7 @@
 * 로그인 요청: POST /login
 * jwt 토큰 reisuue 요청: POST /reissue
 * 로그아웃 요청: POST /logout
+* 비밀번호 변경: POST /change-password
 
 
 
