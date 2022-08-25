@@ -16,7 +16,16 @@
 
 
 
-## 메인 화면 : /map**
+## 메인 화면 : /map/**
 * 가게 기본 정보 조회 : GET /map/store
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
+
+
+## 게시판 : /board/**
+* 게시판 목록 조회 : GET /board/list
+* 게시판 키워드 조회: GET /board/list?keyword="abc"
+* 글 상세 조회: GET /board/list/{article_id}
+* 글 작성/수정 : POST /board/write
+* 글 삭제 : DELETE /board/delete/{article_id}
+
 
