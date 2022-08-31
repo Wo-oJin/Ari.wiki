@@ -1,6 +1,6 @@
 # 필요한 API 목록 정리
 
-## 인증 관련 : /auth**</br>
+## 인증 관련 : /auth/**</br>
 ### 회원가입
 * User 회원 가입 요청: POST /signup-user
 * Owner 회원 가입 요청: POST /signup-owner
@@ -13,6 +13,9 @@
 * jwt 토큰 reisuue 요청: POST /reissue
 * 로그아웃 요청: POST /logout
 * 비밀번호 변경: POST /change-password
+
+## 마이 페이지:
+* 
 
 
 
