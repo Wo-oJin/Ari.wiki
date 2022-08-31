@@ -15,7 +15,12 @@
 * 비밀번호 변경: POST /change-password
 
 ## 마이 페이지:
-* 
+* 기존 가게정보 불러오기: GET /edit/store
+* 가게 정보 수정: POST /edit/store
+* 기존 이벤트 불러오기: GET edit/self-event
+* 이벤트 추가: POST /add/self-event
+* 이벤트 수정: POST /edit/self-event
+* 이벤트 삭제: POST /delete/self-event
 
 
 
