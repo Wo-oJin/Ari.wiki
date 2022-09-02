@@ -1,12 +1,12 @@
 # 필요한 API 목록 정리
 
-## 인증 관련 : /auth/**</br>
+## 인증 관련 : 
 ### 회원가입
-* User 회원 가입 요청: POST /signup-user
-* Owner 회원 가입 요청: POST /signup-owner
-* Owner 가입코드 인증: POST /signup-code
-* 이메일 인증코드 전송: POST /email
-* 이메일 인증코드 검증: POST /email-auth
+* User 회원 가입 요청: POST /auth/signup-user
+* Owner 회원 가입 요청: POST /auth/signup-owner
+* Owner 가입코드 인증: POST /auth/signup-code
+* 이메일 인증코드 전송: POST /auth/email
+* 이메일 인증코드 검증: POST /auth/email-auth
 
 ### 로그인/로그아웃
 * 로그인 요청: POST /login
@@ -24,13 +24,13 @@
 
 
 
-## 메인 화면 : /map/**
+## 메인 화면 : 
 * 가게 기본 정보 조회 : GET /map/store
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 * 가게 찜 버튼 클릭 : POST /member/favorite/add?storeId=?
 * 현재 유저의 가게 찜 정보 조회: GET /member/favorite_list
 
-## 게시판 : /board/**
+## 게시판 : 
 * 게시판 목록 조회 : GET /board/list
 * 게시판 키워드 조회: GET /board/list?keyword="abc"
 * 글 상세 조회: GET /board/list/{article_id}
