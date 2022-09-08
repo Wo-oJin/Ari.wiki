@@ -27,7 +27,7 @@
 ## 메인 화면 : 
 * 가게 기본 정보 조회 : GET /map/store
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
-* 가게 찜 버튼 클릭 : POST /member/favorite/add?storeId=?
+* 가게 찜 버튼 클릭 : POST /member/favorite/toggle?storeId=?
 * 현재 유저의 가게 찜 정보 조회: GET /member/favorite_list
 
 ## 게시판 : 
