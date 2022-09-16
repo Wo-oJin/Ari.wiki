@@ -5,12 +5,13 @@
 * User 회원 가입 요청: POST /auth/signup-user
 * Owner 회원 가입 요청: POST /auth/signup-owner
 * Owner 가입코드 인증: POST /auth/signup-code
+* 이메일 중복검사: POST /auth/check-email
 * 이메일 인증코드 전송: POST /auth/email
 * 이메일 인증코드 검증: POST /auth/email-auth
 
 ### 로그인/로그아웃
 * 로그인 요청: POST /login
-* jwt 토큰 reisuue 요청: POST /reissue
+* jwt 토큰 reissue 요청: POST /reissue
 * 로그아웃 요청: POST /logout
 * 비밀번호 변경: POST /change-password
 
@@ -21,6 +22,8 @@
 * 이벤트 추가: POST /add/self-event
 * 이벤트 수정: POST /edit/self-event
 * 이벤트 삭제: POST /delete/self-event
+* 가게 추가: POST /add/store
+* 이벤트 갯수: POST /member/event-num
 
 
 
