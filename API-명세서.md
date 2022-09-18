@@ -38,14 +38,8 @@
 * 게시판 키워드 조회: GET /board/list?keyword="abc"
 * 글 상세 조회: GET /board/list/{article_id}
 * 글 작성 : POST /board/write
-* 글 작성 페이지 진입 시 작성자 소유 가게 조회; : GET /board/write/getAuthorStore
-  - response 형식: (ex)
-    authorList = [
-    { storeName: "미스터쉐프", id: 4 },
-    { storeName: "미스터쉐프포차", id: 2 },
-    { storeName: "쉐프의 포차", id: 6 },
-  ]
-* 글 수정 : POST /board/update/{id}
+* 글 작성 페이지 진입 시 작성자 소유 가게 조회 : GET /member/stores
+* 글 수정 : GET/POST /board/update/{id}
 * 글 삭제 : DELETE /board/delete/{article_id}
 
 
