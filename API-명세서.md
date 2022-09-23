@@ -25,9 +25,10 @@
 * 가게 추가: POST /add/store
 * 이벤트 갯수: POST /member/event-num
 
-
-
 ## 메인 화면 : 
+* 카테고리별 가게 불러오기 : GET /map/find
+
+## 지도 화면 : 
 * 가게 기본 정보 조회 : GET /map/store
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 * 가게 찜 버튼 클릭 : POST /member/favorite/toggle?storeId=?
@@ -42,4 +43,9 @@
 * 글 수정 : GET/PUT /board/update/{id}
 * 글 삭제 : DELETE /board/delete/{article_id}
 
-
+## 채팅:
+* 채팅 히스토리 조회 : GET /chat/room
+* subscribe: /topic/public
+* 유저 입장: (STOMP) /app/chat/addUser
+* 유저 퇴장: (STOMP) /app/chat/exitUser
+* 채팅 전송: (STOMP) /app/chat/sendMessage
