@@ -26,7 +26,7 @@
 * 이벤트 갯수: POST /member/event-num
 
 ## 메인 화면 : 
-* 카테고리별 가게 불러오기 : GET /map/find
+* 카테고리별 가게 불러오기 : GET /map/find?code=""
 
 ## 지도 화면 : 
 * 가게 기본 정보 조회 : GET /map/store
