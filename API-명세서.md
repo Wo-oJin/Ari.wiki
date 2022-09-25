@@ -42,6 +42,8 @@
 * 글 작성 페이지 진입 시 작성자 소유 가게 조회 : GET /member/stores
 * 글 수정 : GET/PUT /board/update/{id}
 * 글 삭제 : DELETE /board/delete/{article_id}
+* 좋아요 게시글 목록 : GET /board/like
+* 좋아요 버튼 클릭 : POST /board/favorite/toggle?articleId={게시글_id}
 
 ## 채팅:
 * 채팅 히스토리 조회 : GET /chat/room
