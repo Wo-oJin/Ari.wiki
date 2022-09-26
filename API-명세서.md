@@ -46,6 +46,7 @@
 * 글 삭제 : DELETE /board/delete/{article_id}
 * 좋아요 게시글 목록 : GET /board/like
 * 좋아요 버튼 클릭 : POST /board/favorite/toggle?articleId={게시글_id}
+* 게시글 작성자가 소유한 모든 가게 이름 가져오기: GET /member/stores
 
 ## 채팅:
 * 채팅 히스토리 조회 : GET /chat/room
