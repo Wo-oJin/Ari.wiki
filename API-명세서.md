@@ -27,7 +27,8 @@
 
 ## 메인 화면 : 
 * 카테고리별 가게 불러오기 : GET /map/category?code=""
-* 가게 이름 검색: GET /map/find?keyword=""
+* 키워드로 가게 검색(메인화면 검색창): GET /map/find?keyword=""
+* 가게 상세 정보 조회 : GET /map/store/{store_id}
 
 ## 지도 화면 : 
 * 가게 기본 정보 조회 : GET /map/store
