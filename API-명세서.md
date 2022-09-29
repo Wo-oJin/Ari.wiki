@@ -29,9 +29,10 @@
 * 카테고리별 가게 불러오기 : GET /map/category?code=""
 * 키워드로 가게 검색(메인화면 검색창): GET /map/find?keyword=""
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
+* 모든 가게 조회: GET /map/all-stores
 
 ## 지도 화면 : 
-* 가게 기본 정보 조회 : GET /map/store
+* 가게 기본 정보 조회 : GET /map/all-stores
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 * 가게 찜 버튼 클릭 : POST /member/favorite/toggle?storeId=?
 * 현재 유저의 가게 찜 정보 조회: GET /member/favorite_list
