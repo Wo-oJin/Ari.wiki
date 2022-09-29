@@ -26,8 +26,8 @@
 * 이벤트 갯수: POST /member/event-num
 
 ## 메인 화면 : 
-* 카테고리별 가게 불러오기 : GET /map/category?code=""
-* 키워드로 가게 검색(메인화면 검색창): GET /map/find?keyword=""
+* 카테고리별 가게 불러오기 : GET /map/category?code="한식"
+* 키워드로 가게 검색(메인화면 검색창): GET /map/find?keyword="미스터쉐프"
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 * 모든 가게 조회: GET /map/all-stores
 
