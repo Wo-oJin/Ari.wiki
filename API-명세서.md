@@ -49,6 +49,17 @@
 * 좋아요 버튼 클릭 : POST /board/favorite/toggle?articleId={게시글_id}
 * 게시글 작성자가 소유한 모든 가게 이름 가져오기: GET /member/stores
 
+## 협약 관련:
+* api 요청 가게(들)의 id/이름 조회: GET /partnership/store-list
+* 제휴 요청: POST /partnership/request
+* 받은 협약의 id와 발신 가게: GET /partnership/received?storeId={대상 가게 id}
+* 보낸 협약의 id와 발신 가게: GET /partnership/send?storeId={대상 가게 id}
+* 완료된 협약의 id와 가게 이름: GET /partnership/completed?storeId={대상 가게 id}
+* 제휴 정보 확인: GET /partnership/info?storeId={요청하는 가게 id}&partnershipId={대상 협약 id}
+* 협약 승인: POST /partnership/approve?storeId={}&partnershipId={대상 협약 id}
+* 협약 거절: POST /partnership/reject?storeId={}&partnershipId={대상 협약 id}
+
+
 ## 채팅:
 * 채팅 히스토리 조회 : GET /chat/room
 * subscribe: /topic/public
