@@ -31,6 +31,7 @@
 * 키워드로 가게 검색(메인화면 검색창): GET /map/find?keyword="미스터쉐프"
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 * 모든 가게 조회: GET /map/all-stores
+* 랜덤 이벤트 불러오기 : GET /map/random-events
 
 ## 지도 화면 : 
 * 가게 기본 정보 조회 : GET /map/all-stores
