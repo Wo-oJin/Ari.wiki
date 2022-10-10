@@ -60,6 +60,7 @@
 * 제휴 정보 확인: GET /partnership/info?storeId={요청하는 가게 id}&partnershipId={대상 협약 id}
 * 협약 승인: POST /partnership/approve?storeId={}&partnershipId={대상 협약 id}
 * 협약 거절: POST /partnership/reject?storeId={}&partnershipId={대상 협약 id}
+* 새 요청 여부 확인 GET /partnership/check/new-request
 
 
 ## 채팅:
