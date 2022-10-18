@@ -71,6 +71,4 @@
 * 채팅 전송: (STOMP) /app/chat/sendMessage
 
 ## 방문기록 남기기
-* 인증코드 체크: POST /history/check-code?code={입력한 인증 코드}&ownerId={가게 주인 id}
-* 버튼 방문기록 남기기: POST /history/record-button
-* 코드 방문기록 남기기: POST /history/record-code
+* 방문기록 남기기: POST /history/record
