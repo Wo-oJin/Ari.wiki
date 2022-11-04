@@ -24,7 +24,7 @@
 ## 마이 페이지:
 * 기존 가게정보 불러오기: GET /owner/update/store
 * 가게 정보 수정: POST /owner/update/store
-* 기존 이벤트 불러오기: GET /owner/update/private-event
+* 기존 이벤트 불러오기: GET /owner/private-event
 * 이벤트 추가: POST /owner/add/private-event
 * 이벤트 수정: POST /owner/update/private-event
 * 이벤트 삭제: POST /owner/delete/private-event
