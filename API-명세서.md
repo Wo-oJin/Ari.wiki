@@ -22,9 +22,9 @@
 * 비밀번호 변경: POST /auth/change-password
 
 ## 마이 페이지:
-* 기존 가게정보 불러오기: GET /owner/edit/store
+* 기존 가게정보 불러오기: GET /owner/update/store
 * 가게 정보 수정: POST /owner/update/store
-* 기존 이벤트 불러오기: GET /owner/edit/private-event
+* 기존 이벤트 불러오기: GET /owner/update/private-event
 * 이벤트 추가: POST /owner/add/private-event
 * 이벤트 수정: POST /owner/update/private-event
 * 이벤트 삭제: POST /owner/delete/private-event
@@ -34,6 +34,7 @@
 ## 메인 화면 : 
 * 카테고리별 가게 불러오기 : GET /category?code="한식"
 * 전체 가게 불러오기 : GET /category?code="전체"
+* 모든 가게 조회: GET /map/all-stores
 * 키워드로 가게 검색(메인화면 검색창): GET /store?keyword="미스터쉐프"
 * 가게 상세 정보 조회 : GET /member/store/{store_id}
 * 랜덤 이벤트 불러오기 : GET /random-events
