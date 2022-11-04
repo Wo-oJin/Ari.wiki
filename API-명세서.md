@@ -16,10 +16,10 @@
 * 이메일 인증코드 검증: POST /auth/email-auth
 
 ### 로그인/로그아웃
-* 로그인 요청: POST /login
-* jwt 토큰 reissue 요청: POST /reissue
-* 로그아웃 요청: POST /member/logout
-* 비밀번호 변경: POST /change-password
+* 로그인 요청: POST /auth/login
+* jwt 토큰 reissue 요청: POST /auth/reissue
+* 로그아웃 요청: POST /auth/logout
+* 비밀번호 변경: POST /auth/change-password
 
 ## 마이 페이지:
 * 기존 가게정보 불러오기: GET /owner/edit/store
