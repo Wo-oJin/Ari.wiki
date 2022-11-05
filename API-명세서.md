@@ -50,12 +50,11 @@
 * 게시판 키워드 조회: GET /owner/board?keyword="abc"
 * 글 상세 조회: GET /owner/board/{article_id}
 * 글 작성 : POST /owner/board/write
-* 글 작성 페이지 진입 시 작성자 소유 가게 조회 : GET /owner/stores
 * 글 수정 : GET/PUT /owner/board/update/{id}
 * 글 삭제 : DELETE /owner/board/delete/{article_id}
 * 좋아요 게시글 목록 : GET /owner/board/like
 * 좋아요 버튼 클릭 : POST /owner/board/favorite/toggle?articleId={게시글_id}
-* 게시글 작성자가 소유한 모든 가게 이름 가져오기: GET /owner/stores
+* 게시글 작성자가 소유한 모든 가게 이름 가져오기: GET /member/stores
 
 ## 협약 관련:
 * api 요청 가게(들)의 id/이름 조회: GET /owner/partnership/store-list
