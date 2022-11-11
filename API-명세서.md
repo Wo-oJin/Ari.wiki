@@ -43,7 +43,7 @@
 * 가게 기본 정보 조회 : GET /map/all-stores
 * 가게 상세 정보 조회 : GET /map/store/{store_id}
 * 가게 찜 버튼 클릭 : POST /member/favorite/toggle?storeId=?
-* 현재 유저의 가게 찜 정보 조회: GET /member/favorite_list
+* 현재 유저의 가게 찜 정보 조회: GET /member/like
 
 ## 게시판 : 
 * 게시판 목록 조회 : GET /owner/board
