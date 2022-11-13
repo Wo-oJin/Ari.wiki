@@ -75,5 +75,7 @@
 * 유저 퇴장: (STOMP) /app/chat/exitUser
 * 채팅 전송: (STOMP) /app/chat/sendMessage
 
-## 방문기록 남기기
+## 방문기록 관련
 * 방문기록 남기기: POST /user/history/record
+* 자신의 방문기록 확인: GET /member/history
+
