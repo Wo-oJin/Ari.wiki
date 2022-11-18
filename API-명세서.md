@@ -79,3 +79,10 @@
 * 방문기록 남기기: POST /user/history/record
 * 자신의 방문기록 확인: GET /member/history
 
+## 공지사항 관련
+* 공지사항 게시글 저장: POST /admin/notice
+* 공지사항 게시글 수정: PUT /admin/notice/{noticeId}
+* 공지사항 게시글 삭제: DELETE /admin/notice/{noticeId}
+* 공지사항 게시글 목록 가져오기: GET /notice
+* 공지사항 게시글 상세 내용 가져오기: GET /notice/{noticeId}
+
